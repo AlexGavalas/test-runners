@@ -21,7 +21,7 @@ export async function getServer() {
             scope.addHook('onReady', () => {
                 scope.db.connect();
             });
-        })
+        }),
     );
 
     server.get('/', (_, reply) => reply.send('Hello'));
